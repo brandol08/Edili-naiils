@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Edili Arias Nail Studio &amp ; Academy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp ;family=Manrope:wght@400;500;700&amp ;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp ;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#D4A373",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#F5EBE0",
+                        "on-primary-container": "#4A3728",
+                        "secondary": "#82756a",
+                        "on-secondary": "#ffffff",
+                        "secondary-container": "#f6f3f2",
+                        "on-secondary-container": "#50453b",
+                        "surface": "#fbf9f8",
+                        "on-surface": "#1b1c1c",
+                        "surface-variant": "#e4e2e1",
+                        "on-surface-variant": "#50453b",
+                        "background": "#fbf9f8",
+                        "on-background": "#1b1c1c",
+                        "outline": "#82756a",
+                        "outline-variant": "#d4c4b7",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-container": "#f0eded",
+                        "surface-container-high": "#eae8e7",
+                        "surface-container-highest": "#e4e2e1",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, .font-serif { font-family: 'Noto Serif', serif; }
+        .glass-nav {
+            background: rgba(251, 249, 248, 0.7);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-stone-50/70 dark:bg-stone-950/70 backdrop-blur-md">
+<div class="flex justify-between items-center px-6 md:px-12 py-4 max-w-screen-2xl mx-auto">
+<a class="flex items-center" href="#">
+<img alt="Edili Arias Logo" class="h-10 md:h-14 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uibWCxSildr1XoC2rRTtvAy8MnhI7MqX8JG0b1I8SzN9BCY1P9DBX-5q6SDwoe8oc_Yvgw157D3D16Gel4ujkFBXSy1kpOzECPPQGDn4b2UrPm-rTY_SnYmwAV8lBZ4l9_DoYHAvpu3eSmgMrueS9N1KLnkB6IWYIg-cXEH3GAAV3Mbw76gC1rL6sebWO6MybZtP5Rl9pFZyTx5QdRCwKurkVdrSzCSSxtv_2gvAa1ikpqPUENWBwtpU2VGImAFM00TEdb4tT46Cg"/>
+</a>
+<div class="hidden lg:flex gap-8 items-center">
+<a class="text-primary font-bold border-b-2 border-primary transition-colors duration-300 uppercase tracking-wider text-xs" href="#inicio">Inicio</a>
+<a class="text-stone-600 hover:text-primary transition-colors duration-300 font-medium uppercase tracking-wider text-xs" href="#servicios">Servicios</a>
+<a class="text-stone-600 hover:text-primary transition-colors duration-300 font-medium uppercase tracking-wider text-xs" href="#academia">Academia</a>
+<a class="text-stone-600 hover:text-primary transition-colors duration-300 font-medium uppercase tracking-wider text-xs" href="#contacto">Contacto</a>
+<a class="text-stone-600 hover:text-primary transition-colors" href="https://www.instagram.com/ediliarias_nailsstudioacademy" target="_blank">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-label text-sm uppercase tracking-widest hover:scale-95 transition-transform duration-200">
+            Reservar
+        </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center pt-24 overflow-hidden bg-surface" id="inicio">
+<div class="container mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-6 z-10 space-y-8">
+<div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-primary-container text-on-primary-container text-xs font-bold uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">auto_awesome</span>
+                Estilo &amp ; Educación Premium
+            </div>
+<h1 class="text-6xl md:text-8xl leading-tight text-on-background">El Arte de la <span class="italic text-primary">Perfección</span> en tus Manos.</h1>
+<p class="text-lg text-on-surface-variant max-w-lg leading-relaxed">Más que un salón, somos el epicentro de la educación artística en uñas. Descubre un mundo donde la técnica impecable se encuentra con la creatividad sin límites.</p>
+<div class="flex flex-wrap gap-4">
+<a class="inline-flex items-center gap-3 bg-primary text-on-primary px-10 py-5 rounded-full font-bold shadow-lg shadow-primary/20 hover:scale-105 transition-transform" href="https://wa.me/18496343000?text=Hola,%20me%20gustar%C3%ADa%20obtener%20m%C3%A1s%20informaci%C3%B3n">
+<span class="material-symbols-outlined">chat</span>
+                    Agendar Cita vía WhatsApp
+                </a>
+</div>
+</div>
+<div class="md:col-span-6 relative h-[600px] md:h-[800px]">
+<div class="absolute inset-0 bg-surface-container rounded-3xl overflow-hidden shadow-2xl transform md:translate-x-12 md:-rotate-2">
+<img alt="Manicura elegante" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOK0pcztTVVuRuYvQdPq8_2y1c61g9nwc7kFSBsNFvXUONQxrv-MYhezhCChOldWbWHnggjStzDr1FYHiVPvsZUJ5bpU298tf2RQZTxQm3UYuT-grRN8UBlM_238EbgCGwxPnhrVLpjQsXt2UBCW130sFv2x4q9QRr1BnpDU6-xs7u1zPdByTLgkW--TA2VwAVh2RTX0b5qAeFWi8VgyQ_-oRr2EyMhASohszicnvuWETln9pO_kb0iTMVvS-tis0eELkq7ntf74YW"/>
+</div>
+<div class="absolute -bottom-10 -left-10 w-72 h-96 bg-surface-container-lowest rounded-3xl overflow-hidden shadow-xl hidden md:block border-8 border-surface">
+<img alt="Edili Arias Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ugP8X3njq9uWgZIyijujUMmTMGuUHlZeEFEe1YV9fdb9mUMMzjpTZdM3j8O4FolNqb-mvFovzyI-LunpS5gJ3EIfW79Zy-HOTn124CVaBAAyGwF2JVpaWlKlWSASef5ZKuFdVCI1kjD-EYeFkFfPfmb79eb94PCGI49zi3n8dDETBhJhggZPNf3V457HhzUa_6kD0G5jIBJdBHuwM4pT79gwucAX02g6Wdz6Pm2JxwCsLkT9OKSEMmXKkYHQePeqG1aFdDfXpIfiWo"/>
+</div>
+</div>
+</div>
+</header>
+<!-- About Us Section -->
+<section class="py-32 bg-surface-container-low" id="servicios">
+<div class="container mx-auto px-6 md:px-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+<div class="relative order-2 md:order-1">
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4">
+<img alt="Studio Interior" class="rounded-2xl w-full h-64 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClc2tbe26zz1RDeeQGo8CaMU-tx2m-NZyXDcvMEQZ71mwNt76t7ZeP6EaMF-CWHNvKtd4vc-knAZycUQ7WjxjXNfqWNovtChK0SElQTAS8opKDQYlh9ia7T0pwnRKOws0rXdNpY9vmOa1FT16w8GRc2qTNBQ_x_5butEqSjsfeYLo0WKDL-xNEwBx-1WRUSzXw5PPw3Ehrn8TdfZ6DTnCERHEVlrZWY4HmFMdYzHQ4-4Zq6Sd_DSkAuP5jEVHkmms8HvxPiaWUWPVa"/>
+<img alt="Academy Classroom" class="rounded-2xl w-full h-48 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhh_HIG4sfQ1sROnBkduIyIlBQav2oa73DOAqw3rTQrspqLGRVZkqnC1qaz-7dSW6L8tOqVn4ZUs6jZ8KnJtLbqlFuNGu4-NRsTd94BELZo3LzCNWffk7py1UHn1kAbBtw7Lm1AYPCpHzFL5ebUaoqH1BBZz7NvGkRHqxaVjv8ltFHAklWtZ33-yt14jxxMzsPxMy6UNv8DIscmFbwQmyPGBjuHoBE9sWovCr1_gp-8okY4-TOmxaZbUTypYbq-XYrmmuA3_Pp3pIx"/>
+</div>
+<div class="pt-12">
+<img alt="Expert Working" class="rounded-2xl w-full h-[32rem] object-cover shadow-2xl" src="https://lh3.googleusercontent.com/aida/ADBb0ugP8X3njq9uWgZIyijujUMmTMGuUHlZeEFEe1YV9fdb9mUMMzjpTZdM3j8O4FolNqb-mvFovzyI-LunpS5gJ3EIfW79Zy-HOTn124CVaBAAyGwF2JVpaWlKlWSASef5ZKuFdVCI1kjD-EYeFkFfPfmb79eb94PCGI49zi3n8dDETBhJhggZPNf3V457HhzUa_6kD0G5jIBJdBHuwM4pT79gwucAX02g6Wdz6Pm2JxwCsLkT9OKSEMmXKkYHQePeqG1aFdDfXpIfiWo"/>
+</div>
+</div>
+</div>
+<div class="space-y-8 order-1 md:order-2">
+<h2 class="text-4xl md:text-5xl leading-tight">Nuestra Misión: <br/>Elevando Estándares</h2>
+<div class="space-y-6 text-on-surface-variant text-lg leading-relaxed">
+<p>En Edili Arias Nail Studio &amp ; Academy, fusionamos la pasión por el detalle con la excelencia académica. Nuestra misión es transformar cada servicio en una obra de arte y cada alumno en un profesional de élite.</p>
+<p>Creemos en la belleza consciente y en la educación técnica rigurosa, proporcionando herramientas que empoderan a las mujeres para liderar en la industria de la belleza.</p>
+</div>
+<div class="grid grid-cols-2 gap-8 pt-6">
+<div>
+<p class="text-4xl font-serif text-primary">10+</p>
+<p class="text-xs uppercase tracking-widest font-bold text-on-surface-variant">Años de Experiencia</p>
+</div>
+<div>
+<p class="text-4xl font-serif text-primary">500+</p>
+<p class="text-xs uppercase tracking-widest font-bold text-on-surface-variant">Graduadas</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Academia Section with Updated Course List -->
+<section class="py-32 bg-surface" id="academia">
+<div class="container mx-auto px-6 md:px-12">
+<div class="text-center mb-24 max-w-2xl mx-auto space-y-4">
+<span class="text-primary font-bold uppercase tracking-widest text-xs">Excelencia Académica</span>
+<h2 class="text-4xl md:text-6xl">Nuestros Cursos</h2>
+<p class="text-on-surface-variant">Programas especializados diseñados para forjar los nuevos líderes de la industria de la belleza.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Course minimalist cards -->
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/20 hover:border-primary/50 transition-colors group">
+<div class="flex items-start justify-between">
+<h3 class="text-xl font-bold">Manicura y pedicura</h3>
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">spa</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/20 hover:border-primary/50 transition-colors group">
+<div class="flex items-start justify-between">
+<h3 class="text-xl font-bold">Curso básico</h3>
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">school</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/20 hover:border-primary/50 transition-colors group">
+<div class="flex items-start justify-between">
+<h3 class="text-xl font-bold">Curso Intermedio</h3>
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">trending_up</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/20 hover:border-primary/50 transition-colors group">
+<div class="flex items-start justify-between">
+<h3 class="text-xl font-bold">Técnico avanzado</h3>
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">workspace_premium</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/20 hover:border-primary/50 transition-colors group">
+<div class="flex items-start justify-between">
+<h3 class="text-xl font-bold">Técnico de sistema sin olor</h3>
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">science</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/20 hover:border-primary/50 transition-colors group">
+<div class="flex items-start justify-between">
+<h3 class="text-xl font-bold">Artist profesional en uñas artificiales</h3>
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">brush</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/20 hover:border-primary/50 transition-colors group">
+<div class="flex items-start justify-between">
+<h3 class="text-xl font-bold">Técnico en DECORACIÓN inicial</h3>
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">palette</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/20 hover:border-primary/50 transition-colors group">
+<div class="flex items-start justify-between">
+<h3 class="text-xl font-bold">Pestaña y estilismos de ceja</h3>
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">face</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/20 hover:border-primary/50 transition-colors group">
+<div class="flex items-start justify-between">
+<h3 class="text-xl font-bold">Auto maquillaje</h3>
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">content_cut</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/20 hover:border-primary/50 transition-colors group">
+<div class="flex items-start justify-between">
+<h3 class="text-xl font-bold">Maquillaje profesional</h3>
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">styler</span>
+</div>
+</div>
+<div class="bg-primary/5 p-8 rounded-2xl border border-primary/20 flex items-center justify-center">
+<h3 class="text-xl font-bold italic text-primary">Y más...</h3>
+</div>
+</div>
+<div class="mt-20 grid grid-cols-1 md:grid-cols-2 gap-12 bg-surface-container-low p-8 md:p-16 rounded-[3rem] items-center">
+<div class="space-y-6">
+<h2 class="text-4xl">Inscríbete hoy</h2>
+<p class="text-on-surface-variant">Forma parte de la próxima generación de profesionales. Tu camino al éxito comienza aquí con atención personalizada y certificación reconocida.</p>
+<div class="flex flex-col gap-4">
+<div class="flex gap-4 items-center">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-medium">Certificación Oficial</span>
+</div>
+<div class="flex gap-4 items-center">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="font-medium">Prácticas con Modelos Reales</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-3xl shadow-xl shadow-on-surface/5">
+<form action="#" class="space-y-6">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant px-2">Nombre Completo</label>
+<input class="w-full bg-surface-container border-0 rounded-xl focus:ring-2 focus:ring-primary p-4 text-on-surface" placeholder="Maria Garcia" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant px-2">WhatsApp / Teléfono</label>
+<input class="w-full bg-surface-container border-0 rounded-xl focus:ring-2 focus:ring-primary p-4 text-on-surface" placeholder="+1 (829) 559-6520" type="tel"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant px-2">Interés</label>
+<select class="w-full bg-surface-container border-0 rounded-xl focus:ring-2 focus:ring-primary p-4 text-on-surface">
+<option>Información general</option>
+<option>Inscripción inmediata</option>
+</select>
+</div>
+<a class="w-full bg-primary text-on-primary py-5 rounded-xl font-bold uppercase tracking-widest hover:shadow-2xl hover:shadow-primary/30 transition-all inline-block text-center" href="https://wa.me/18295596520?text=Hola,%20estoy%20interesada%20en%20inscribirme%20en%20uno%20de%20los%20cursos%20de%20la%20Academia.">Enviar Solicitud</a>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Follow Us Section -->
+<section class="py-24 bg-primary-container/30">
+<div class="container mx-auto px-6 md:px-12 text-center">
+<div class="max-w-3xl mx-auto space-y-10">
+<h2 class="text-4xl md:text-5xl">Síguenos en Instagram</h2>
+<p class="text-lg text-on-surface-variant">Inspírate con nuestro portafolio diario, tutoriales rápidos y las últimas tendencias en nuestra comunidad.</p>
+<div class="flex justify-center">
+<a class="flex items-center gap-4 bg-surface text-on-surface px-10 py-5 rounded-full font-bold shadow-xl hover:scale-105 transition-transform group" href="https://www.instagram.com/ediliarias_nailsstudioacademy" target="_blank">
+<span class="w-12 h-12 bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 text-white rounded-xl flex items-center justify-center">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</span>
+                    @ediliarias_nailsstudioacademy
+                </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Location & Hours Section -->
+<section class="py-32 bg-surface">
+<div class="container mx-auto px-6 md:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="space-y-10">
+<div class="space-y-4">
+<span class="text-primary font-bold uppercase tracking-widest text-xs">Visítanos</span>
+<h2 class="text-4xl md:text-5xl">Ubicación y Horarios</h2>
+<p class="text-lg text-on-surface-variant">Encuéntranos en el corazón de la ciudad para vivir la experiencia Edili Arias.</p>
+</div>
+<div class="space-y-8">
+<div class="flex gap-6 items-start">
+<div class="w-12 h-12 rounded-2xl bg-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary-container">location_on</span>
+</div>
+<div>
+<h4 class="font-bold text-lg">Dirección</h4>
+<p class="text-on-surface-variant">Calle Principal #123, Edificio Luxury Tower, Nivel 2<br/>Distrito Nacional, Santo Domingo.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="w-12 h-12 rounded-2xl bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container">schedule</span>
+</div>
+<div class="w-full">
+<h4 class="font-bold text-lg mb-4">Horario de Atención</h4>
+<div class="grid grid-cols-1 gap-3 max-w-sm">
+<div class="flex justify-between items-center py-2 border-b border-outline-variant/30">
+<span class="text-on-surface font-medium">Lunes</span>
+<span class="text-error font-bold uppercase text-xs tracking-widest">Cerrado</span>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-outline-variant/30">
+<span class="text-on-surface-variant">Martes a Sábado</span>
+<span class="text-on-surface">9:00 AM - 7:00 PM</span>
+</div>
+<div class="flex justify-between items-center py-2">
+<span class="text-on-surface-variant">Domingo</span>
+<span class="text-on-surface">10:00 AM - 4:00 PM</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="h-[500px] w-full rounded-3xl overflow-hidden shadow-2xl relative bg-stone-200"><iframe allowfullscreen="" class="w-full h-full" height="100%" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3783.2061356844756!2d-70.0429420248084!3d18.519584682573726!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTjCsDMxJzEwLjUiTiA3MMKwMDInMjUuMyJX!5e0!3m2!1ses!2sdo!4v1775516967979!5m2!1ses!2sdo" style="border:0;" width="100%"></iframe></div>
+</div>
+</div>
+</section>
+<!-- Contact/Appointment Section -->
+<section class="py-32 bg-surface-container-low" id="contacto">
+<div class="container mx-auto px-6 md:px-12">
+<div class="bg-primary-container/20 rounded-[3rem] p-12 md:p-24 overflow-hidden relative">
+<div class="absolute top-0 right-0 -m-20 w-80 h-80 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="absolute bottom-0 left-0 -m-20 w-80 h-80 bg-secondary/10 rounded-full blur-3xl"></div>
+<div class="max-w-4xl mx-auto text-center space-y-12 relative z-10">
+<h2 class="text-4xl md:text-6xl italic">¿Lista para tu transformación?</h2>
+<p class="text-xl text-on-surface-variant">Estamos aquí para escucharte. Ya sea para agendar una cita o consultar sobre nuestros programas académicos.</p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6">
+<a class="flex items-center gap-4 bg-surface-container-lowest text-on-surface px-8 py-5 rounded-full font-bold hover:scale-105 transition-transform group" href="https://wa.me/18496343000?text=Hola,%20me%20gustar%C3%ADa%20agendar%20una%20cita">
+<span class="w-10 h-10 bg-green-500 text-white rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">chat</span>
+</span>
+                        Habla con nosotros para citas
+                    </a>
+<a class="flex items-center gap-4 bg-surface-container-lowest text-on-surface px-8 py-5 rounded-full font-bold hover:scale-105 transition-transform group" href="https://wa.me/18295596520?text=Hola,%20tengo%20una%20consulta%20sobre%20los%20programas%20de%20la%20Academia.">
+<span class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">school</span>
+</span>
+                        Consultas sobre la Academia
+                    </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-16 bg-stone-100 dark:bg-stone-900 border-t border-surface-container">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 max-w-7xl mx-auto">
+<div class="space-y-6">
+<a class="flex items-center" href="#">
+<img alt="Edili Arias Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uibWCxSildr1XoC2rRTtvAy8MnhI7MqX8JG0b1I8SzN9BCY1P9DBX-5q6SDwoe8oc_Yvgw157D3D16Gel4ujkFBXSy1kpOzECPPQGDn4b2UrPm-rTY_SnYmwAV8lBZ4l9_DoYHAvpu3eSmgMrueS9N1KLnkB6IWYIg-cXEH3GAAV3Mbw76gC1rL6sebWO6MybZtP5Rl9pFZyTx5QdRCwKurkVdrSzCSSxtv_2gvAa1ikpqPUENWBwtpU2VGImAFM00TEdb4tT46Cg"/>
+</a>
+<p class="text-stone-500 text-sm leading-relaxed">Redefiniendo el estándar de belleza y educación profesional en el cuidado de uñas.</p>
+</div>
+<div class="space-y-6">
+<h5 class="all-caps tracking-widest text-[10px] font-bold text-primary">NAVEGACIÓN</h5>
+<ul class="space-y-4">
+<li><a class="text-stone-500 hover:text-primary transition-opacity text-sm" href="#inicio">Inicio</a></li>
+<li><a class="text-stone-500 hover:text-primary transition-opacity text-sm" href="#servicios">Servicios</a></li>
+<li><a class="text-stone-500 hover:text-primary transition-opacity text-sm" href="#academia">Academia</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h5 class="all-caps tracking-widest text-[10px] font-bold text-primary">SÍGUENOS</h5>
+<div class="flex gap-6">
+<a class="text-stone-500 hover:text-primary transition-opacity flex items-center gap-2" href="https://www.instagram.com/ediliarias_nailsstudioacademy" target="_blank">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+                    Instagram
+                </a>
+</div>
+<div class="pt-4 space-y-2">
+<p class="text-stone-500 text-xs">Ubicación: Calle Principal #123, Luxury District</p>
+<p class="text-stone-500 text-[10px] uppercase tracking-tighter">Lun: Cerrado | Mar-Sáb: 9am-7pm | Dom: 10am-4pm</p>
+</div>
+</div>
+</div>
+<div class="mt-16 pt-8 px-12 border-t border-stone-200 text-center">
+<p class="text-stone-500 text-sm">© 2024 Edili Arias Nail Studio &amp ; Academy. Todos los derechos reservados.</p>
+</div>
+</footer>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-8 right-8 z-[100] w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-300 group" href="https://wa.me/18496343000?text=Hola,%20me%20gustar%C3%ADa%20obtener%20m%C3%A1s%20informaci%C3%B3n">
+<span class="material-symbols-outlined text-3xl">chat</span>
+<span class="absolute right-20 bg-surface-container-lowest text-on-surface px-4 py-2 rounded-lg text-sm font-bold shadow-xl whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
+        ¿Cómo podemos ayudarte?
+    </span>
+</a>
+</body></html>
